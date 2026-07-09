@@ -7,10 +7,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Visualizador de Perfil do GitHub</title>
 
-    <link rel="stylesheet" href="src/css/reset.css">
-    <link rel="stylesheet" href="src/css/styles.css">
-    <link rel="stylesheet" href="src/css/animations.css">
-    <link rel="stylesheet" href="src/css/responsive.css">
+    <link rel="stylesheet" href="./src/css/reset.css">
+    <link rel="stylesheet" href="./src/css/animations.css">
+    <link rel="stylesheet" href="./src/css/responsive.css">
+    <link rel="stylesheet" href="./src/css/styles.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.14.0/devicon.min.css">
 </head>
 
@@ -22,16 +22,17 @@
             <header>
                 <h2>Buscar Usuário</h2>
                 <p class="search-hint">Digite o nome de usuário do GitHub e tenha acesso aos dados do perfil</p>
-                <input type="text" id="input-search" placeholder="Digite o nome do usuário no GitHub">
-                
-                <input type="button" value="Buscar" id="btn-search">
+                <form id="search-form">
+                    <input type="text" id="input-search" placeholder="Digite o nome do usuário no GitHub">
+                    <input type="submit" value="Buscar" id="btn-search">
+                </form>
             </header>
 
             <div class="profile-results"></div>
         </section>
-    </main>
 
-    <script src="index.js"></script>
+    </main>
+    <script src="./src/js/app.js"></script>
 </body>
 
 </html>
